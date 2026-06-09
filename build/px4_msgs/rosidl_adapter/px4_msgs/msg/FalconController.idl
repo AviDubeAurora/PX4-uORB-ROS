@@ -1,0 +1,63 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from px4_msgs/msg/FalconController.msg
+// generated code does not contain a copyright notice
+
+
+module px4_msgs {
+  module msg {
+    typedef float float__3[3];
+    struct FalconController {
+      int32 controller_type;
+
+      @verbatim (language="comment", text=
+        "Roll/pitch/yaw")
+      float__3 proportional_gain;
+
+      float__3 integral_gain;
+
+      float__3 derivative_gain;
+
+      uint64 timestamp;
+
+      @verbatim (language="comment", text=
+        "Rate Errors")
+      float roll_rate_error;
+
+      float pitch_rate_error;
+
+      float yaw_rate_error;
+
+      @verbatim (language="comment", text=
+        "Integrals")
+      float roll_rate_integral;
+
+      float pitch_rate_integral;
+
+      float yaw_rate_integral;
+
+      @verbatim (language="comment", text=
+        "Outputs")
+      float roll_torque;
+
+      float pitch_torque;
+
+      float yaw_torque;
+
+      @verbatim (language="comment", text=
+        "Setpoints")
+      float roll_rate_sp;
+
+      float pitch_rate_sp;
+
+      float yaw_rate_sp;
+
+      @verbatim (language="comment", text=
+        "Actual Rates")
+      float roll_rate;
+
+      float pitch_rate;
+
+      float yaw_rate;
+    };
+  };
+};
